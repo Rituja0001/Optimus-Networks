@@ -41,7 +41,7 @@ export default function OpticFeatures() {
                 type="button"
                 aria-pressed={active}
                 onClick={() => setActiveTab(feat.id)}
-                className={`relative w-full text-left px-7 py-7 sm:px-8 sm:py-8 rounded-[24px] cursor-pointer overflow-hidden border-0 transition-colors ${
+                className={`relative flex flex-col items-start w-full text-left px-7 py-7 sm:px-8 sm:py-8 rounded-[24px] cursor-pointer overflow-hidden border-0 transition-colors ${
                   active ? 'bg-transparent' : 'bg-transparent hover:bg-white/[0.04]'
                 }`}
               >
@@ -57,13 +57,13 @@ export default function OpticFeatures() {
                   />
                 )}
                 <h3
-                  className={`relative text-[22px] sm:text-[24px] font-[500] tracking-[-0.02em] leading-[1.35] mb-2 transition-colors ${
+                  className={`relative w-full text-left text-[22px] sm:text-[24px] font-[500] tracking-[-0.02em] leading-[1.35] mb-2 transition-colors ${
                     active ? 'text-white' : 'text-white/95'
                   }`}
                 >
                   {feat.title}
                 </h3>
-                <p className="relative text-[15px] sm:text-[16px] font-[400] text-white/70 tracking-[-0.02em] leading-[1.5em]">
+                <p className="relative w-full max-w-[360px] text-left text-[15px] sm:text-[16px] font-[400] text-white/70 tracking-[-0.02em] leading-[1.5em]">
                   {feat.description}
                 </p>
               </button>
