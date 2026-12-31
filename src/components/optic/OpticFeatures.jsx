@@ -49,7 +49,11 @@ export default function OpticFeatures() {
                   <motion.span
                     layoutId="optic-feature-tab"
                     transition={{ type: 'spring', stiffness: 380, damping: 34 }}
-                    className="absolute inset-0 rounded-[24px] bg-white/[0.06]"
+                    className="absolute inset-0 rounded-[24px] border border-white/[0.08] bg-white/[0.05] backdrop-blur-[20px]"
+                    style={{
+                      backgroundImage:
+                        'radial-gradient(90% 120% at 100% 50%, rgba(45, 108, 223, 0.22) 0%, rgba(255, 255, 255, 0.04) 55%, rgba(255, 255, 255, 0.02) 100%)',
+                    }}
                   />
                 )}
                 <h3
