@@ -1,8 +1,7 @@
 {
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/api/send-lead", "destination": "/api/send-lead" },
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
+

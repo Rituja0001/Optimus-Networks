@@ -24,7 +24,8 @@ export default function TermsPage() {
         "3.1  We warrant that we will use reasonable care and skill in our performance of the Services which will comply with the quotation, including any specification in all material respects. We can make any changes to the Services which are necessary to comply with any applicable law or safety requirement, and we will notify you if this is necessary.",
         "3.2  We will use our reasonable endeavours to complete the performance of the Services within the time agreed or as set out in the quotation; however, time shall not be of the essence in the performance of our obligations.",
         "3.3  All of these Terms and Conditions apply to the supply of any goods as well as Services unless we specify otherwise.",
-        "3.4  Pre-allocated Professional Services time (Pool Time) purchases are valid for 12 months from the date of purchase, after which they will expire."
+        "3.4  Pre-allocated Professional Services time (Pool Time) purchases are valid for 12 months from the date of purchase, after which they will expire.",
+        "3.5  Risk in any goods passes to you on delivery, and you must inspect them on receipt and notify us in writing of any damage, shortage or defect within three business days of delivery, after which the goods are deemed accepted; our liability for damaged or defective goods is limited to repair, replacement or credit of the item concerned."
       ]
     },
     {
@@ -179,7 +180,7 @@ export default function TermsPage() {
     <div className="w-full bg-white flex flex-col items-center pt-[48px] sm:pt-[72px] lg:pt-[96px] pb-[64px] sm:pb-[88px] lg:pb-[112px] px-5 sm:px-[30px] gap-[36px] sm:gap-[48px]">
       {/* Page Title Container - max-w-[720px] */}
       <div className="w-full max-w-[720px] flex flex-col items-start gap-[12px]">
-        <h1 className="text-[36px] sm:text-[44px] lg:text-[52px] font-[600] tracking-[-0.035em] text-[#0a0a0a] leading-[1.1em] m-0 text-left [text-wrap:balance]">
+        <h1 className="text-[36px] sm:text-[44px] lg:text-[52px] font-[500] tracking-[-0.035em] text-[#0a0a0a] leading-[1.1em] m-0 text-left [text-wrap:balance]">
           Terms &amp; Conditions
         </h1>
       </div>
@@ -189,7 +190,7 @@ export default function TermsPage() {
         {sections.map((sec, sIdx) => (
           <div key={sIdx} className="w-full flex flex-col items-start gap-[14px]">
             {/* Heading: font-size 28px, weight 600 */}
-            <h2 className="text-[24px] sm:text-[28px] font-[600] tracking-[-0.025em] text-[#0a0a0a] leading-[1.25em] m-0 text-left">
+            <h2 className="text-[24px] sm:text-[28px] font-[500] tracking-[-0.025em] text-[#0a0a0a] leading-[1.25em] m-0 text-left">
               {sec.title}
             </h2>
 

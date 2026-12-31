@@ -2,6 +2,14 @@
 
 @font-face {
   font-family: "Inter";
+  src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Inter";
   src: url("https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZ1rib2Bg-4.woff2") format("woff2");
   font-display: swap;
   font-style: normal;
@@ -10,26 +18,18 @@
 
 @font-face {
   font-family: "Inter";
+  src: url("https://fonts.gstatic.com/s/inter/v21/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc2dtRipWF.woff2") format("woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Inter";
   src: url("https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZ1rib2Bg-4.woff2") format("woff2");
   font-display: swap;
   font-style: normal;
-  font-weight: 500;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZ1rib2Bg-4.woff2") format("woff2");
-  font-display: swap;
-  font-style: normal;
-  font-weight: 600;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2") format("woff2");
-  font-display: swap;
-  font-style: normal;
-  font-weight: 700;
+  font-weight: 500 900;
 }
 
 @font-face {
@@ -41,13 +41,83 @@
   size-adjust: 107.89%;
 }
 
+@font-face {
+  font-family: "Geist";
+  src: url("https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RwuM4mJPby1QNtA.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RnOM4mJPby1QNtA.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RruM4mJPby1QNtA.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("https://fonts.gstatic.com/s/geistmono/v6/or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeE9KJ5W7ihaO_CS.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("https://fonts.gstatic.com/s/geistmono/v6/or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeEPKK5U5Ck.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Inter Optic";
+  src: url("/optic/InterVariable.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 100 900;
+}
+
 @theme {
   --font-sans: "Inter", "Inter Placeholder", sans-serif;
+  --font-weight-semibold: 500;
+  --font-weight-bold: 500;
+  --font-weight-extrabold: 500;
+  --font-weight-black: 500;
 }
 
 :root {
   font-family: "Inter", "Inter Placeholder", sans-serif;
   --font-family: "Inter", "Inter Placeholder", sans-serif;
+  font-synthesis-weight: none;
+
+  /* Optic (/optic) design tokens extracted from live Framer site */
+  --optic-bg: #000000;
+  --optic-surface: #0a0a0a;
+  --optic-card: rgba(13, 13, 13, 0.8);
+  --optic-card-inner: rgba(20, 20, 20, 0.5);
+  --optic-border: rgba(255, 255, 255, 0.1);
+  --optic-border-subtle: rgba(255, 255, 255, 0.08);
+  --optic-text: #ffffff;
+  --optic-text-soft: #f5f5f8;
+  --optic-text-muted: #ababab;
+  --optic-accent: #0b5cd5;
+  --optic-accent-light: #6fb0ff;
+  --optic-status-up: #2ecc71;
+  --optic-status-warn: #ffa502;
+  --optic-status-down: #ff7474;
+  --optic-status-info: #488ee8;
 }
 
 html,
@@ -59,6 +129,57 @@ textarea,
 select,
 * {
   font-family: "Inter", "Inter Placeholder", sans-serif;
+  font-synthesis-weight: none;
+}
+
+.optic-font-geist-mono {
+  font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.optic-font-geist {
+  font-family: "Geist", "Inter", sans-serif;
+}
+
+.optic-demo-input:-webkit-autofill,
+.optic-demo-input:-webkit-autofill:hover,
+.optic-demo-input:-webkit-autofill:focus,
+.optic-demo-input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #161616 inset !important;
+  -webkit-text-fill-color: #f5f5f8 !important;
+  caret-color: #f5f5f8;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.optic-dash-mask {
+  -webkit-mask-image: linear-gradient(180deg, #000 88%, rgba(0, 0, 0, 0.35) 97%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 88%, rgba(0, 0, 0, 0.35) 97%, transparent 100%);
+}
+
+@media (min-width: 768px) {
+  .optic-dash-mask {
+    -webkit-mask-image: linear-gradient(180deg, #000 62%, rgba(0, 0, 0, 0.28) 88%, rgba(0, 0, 0, 0.02) 100%);
+    mask-image: linear-gradient(180deg, #000 62%, rgba(0, 0, 0, 0.28) 88%, rgba(0, 0, 0, 0.02) 100%);
+  }
+}
+
+@keyframes optic-badge-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer base {
+  strong,
+  b,
+  th {
+    font-weight: 500;
+  }
 }
 
 @layer utilities {
@@ -76,5 +197,193 @@ select,
 
   .animate-pulse-ring {
     animation: pulse-dot-ring 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+  }
+}
+
+.admin-sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+}
+.admin-sidebar-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.admin-sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.admin-sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 9999px;
+}
+.admin-sidebar-scroll:hover::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.optinet-cv,
+.optinet-cv * {
+  font-family: "Inter Optic", "Inter", "Inter Placeholder", sans-serif;
+  font-feature-settings: normal;
+  font-variant-ligatures: normal;
+}
+
+.optinet-cv .optic-font-geist-mono {
+  font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-feature-settings: normal;
+}
+
+.optinet-cv .optic-font-geist {
+  font-family: "Geist", "Inter Optic", "Inter", sans-serif;
+  font-feature-settings: normal;
+}
+
+@keyframes lt-enterprise-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.lt-enterprise-track {
+  animation: lt-enterprise-scroll 22s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lt-enterprise-track {
+    animation: none;
+  }
+  .ts-dash-flow {
+    animation: none;
+  }
+  .festive-snow-layer {
+    display: none;
+  }
+}
+
+@keyframes ts-dash-move {
+  to {
+    stroke-dashoffset: -14;
+  }
+}
+
+.ts-dash-flow {
+  animation: ts-dash-move 1s linear infinite;
+}
+
+@keyframes festive-snowfall {
+  0% {
+    transform: translate3d(0, -24px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(var(--snow-drift, 14px), 52vh, 0) rotate(120deg);
+  }
+  100% {
+    transform: translate3d(0, 106vh, 0) rotate(240deg);
+  }
+}
+
+.festive-snowflake {
+  animation-name: festive-snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@keyframes optic-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.optic-panel-enter {
+  animation: optic-fade-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes optic-cursor-bob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(4px, -4px, 0);
+  }
+}
+
+.optic-cursor-float {
+  animation: optic-cursor-bob 2.8s ease-in-out infinite;
+}
+
+.optic-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.optic-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.optic-marquee-wrap:hover .lt-enterprise-track {
+  animation-play-state: paused;
+}
+
+@keyframes optic-status-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+.optic-dot-pulse {
+  animation: optic-status-pulse 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes optic-radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.optic-radar-sweep {
+  animation: optic-radar-sweep 7s linear infinite;
+}
+
+@keyframes optic-packet-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.optic-packet-line {
+  animation: optic-packet-flow 1.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .optic-panel-enter,
+  .optic-cursor-float,
+  .optic-dot-pulse,
+  .optic-radar-sweep,
+  .optic-packet-line {
+    animation: none;
+  }
+  .optic-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
   }
 }
