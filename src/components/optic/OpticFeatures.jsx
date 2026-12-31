@@ -155,53 +155,62 @@ export default function OpticFeatures() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -8 }}
                   transition={{ duration: 0.28, ease: EASE_SMOOTH }}
-                  className="space-y-3"
+                  className="flex flex-col gap-[12px]"
                 >
-                  <div className="flex items-center gap-2.5">
-                    <div className="flex-1 h-[38px] px-3.5 rounded-full border border-white/[0.08] bg-white/[0.03] flex items-center gap-2 text-[11.5px] text-[#ababab] tabular-nums">
-                      <RefreshCw size={12} className="shrink-0 opacity-75" />
+                  <div className="flex items-center gap-[10px]">
+                    <div className="flex-1 h-[42px] px-4 rounded-full border border-white/[0.06] bg-white/[0.04] flex items-center gap-2.5 text-[12.5px] text-white/60 tabular-nums">
+                      <RefreshCw size={14} className="shrink-0 opacity-70" />
                       <span className="truncate">Last sync today at 15:55:12 GMT</span>
                     </div>
-                    <div className="w-[38px] h-[38px] rounded-full border border-white/[0.08] bg-white/[0.03] flex items-center justify-center text-[#ababab] shrink-0">
-                      <Search size={13} />
+                    <div className="w-[42px] h-[42px] rounded-full border border-white/[0.06] bg-white/[0.04] flex items-center justify-center text-white/80 shrink-0">
+                      <Search size={16} strokeWidth={1.7} />
                     </div>
                   </div>
 
-                  <div className="space-y-2.5">
+                  <div className="flex flex-col gap-[10px]">
                     {OPTIC_CONFIG_VERSIONS.map((item) => (
                       <div
                         key={item.version}
-                        className={`relative px-4 py-3 rounded-[14px] border flex items-center justify-between gap-3 transition-all ${
+                        className={`relative min-h-[60px] px-4 py-3.5 rounded-[18px] border flex items-center justify-between gap-3 transition-all ${
                           item.changed
-                            ? 'bg-[#131926]/85 border-white/[0.15]'
-                            : 'bg-white/[0.025] border-white/[0.07]'
+                            ? 'bg-[#1b2b46]/70 border-white/[0.12]'
+                            : 'bg-white/[0.03] border-white/[0.06]'
                         }`}
                       >
-                        <div className="flex items-center gap-3 min-w-0">
+                        {item.changed && (
+                          <div
+                            className="pointer-events-none absolute inset-0 rounded-[18px] opacity-80"
+                            style={{
+                              background:
+                                'radial-gradient(65% 90% at 50% 55%, rgba(11, 92, 213, 0.28), transparent)',
+                            }}
+                          />
+                        )}
+                        <div className="relative flex items-center gap-3.5 min-w-0">
                           <span
-                            className={`w-6 h-6 rounded-full border flex items-center justify-center shrink-0 ${
+                            className={`w-[34px] h-[34px] rounded-full border flex items-center justify-center shrink-0 ${
                               item.ok
-                                ? 'border-white/[0.14] text-white/60'
-                                : 'border-white/[0.2] text-white/75'
+                                ? 'border-white/[0.14] text-white/75'
+                                : 'border-white/[0.2] text-white/85'
                             }`}
                           >
-                            {item.ok ? <Check size={11} /> : <X size={11} />}
+                            {item.ok ? <Check size={14} strokeWidth={1.8} /> : <X size={14} strokeWidth={1.8} />}
                           </span>
-                          <span className="text-[12.5px] font-[500] text-white/90 truncate">
+                          <span className="text-[13px] font-[500] text-white/95 truncate">
                             {item.version}{' '}
                             {item.tag && (
-                              <span className="text-[#ababab] font-[400]">{item.tag}</span>
+                              <span className="text-white/55 font-[400]">{item.tag}</span>
                             )}
                           </span>
                         </div>
-                        <span className="text-[10.5px] sm:text-[11px] text-[#ababab] whitespace-nowrap tabular-nums">
+                        <span className="relative text-[12px] text-white/75 whitespace-nowrap tabular-nums">
                           {item.timestamp}
                         </span>
 
                         {item.changed && (
-                          <div className="optic-cursor-float pointer-events-none hidden sm:flex items-center gap-1.5 absolute left-[30%] -bottom-5 z-10">
+                          <div className="optic-cursor-float pointer-events-none hidden sm:flex items-center gap-1.5 absolute left-[18%] -bottom-[14px] z-10">
                             <PointerCursorGraphic />
-                            <span className="px-3 py-1 rounded-full bg-[#1a1a1f] border border-white/[0.12] text-[11px] text-white/90 shadow-lg">
+                            <span className="px-3 py-1 rounded-full bg-[#1a1a1f] border border-white/[0.1] text-[12px] font-[400] text-white/95 shadow-lg">
                               Change detected
                             </span>
                           </div>
@@ -221,34 +230,34 @@ export default function OpticFeatures() {
                   transition={{ duration: 0.28, ease: EASE_SMOOTH }}
                   className="overflow-x-auto tabular-nums"
                 >
-                  <div className="min-w-[380px] space-y-2">
-                    <div className="grid grid-cols-12 px-4 pb-1 text-[11px] text-[#ababab]">
+                  <div className="min-w-[380px] flex flex-col gap-[8px]">
+                    <div className="grid grid-cols-12 px-5 pt-2 pb-1 text-[12px] font-[500] text-white/90">
                       <span className="col-span-3">Date</span>
                       <span className="col-span-3">Time</span>
                       <span className="col-span-4">Hostname</span>
                       <span className="col-span-2">Level</span>
                     </div>
 
-                    <div className="space-y-1.5">
+                    <div className="flex flex-col gap-[8px]">
                       {OPTIC_SYSLOG_ROWS.map((row, idx) => (
                         <div
                           key={idx}
-                          className={`grid grid-cols-12 items-center px-4 py-2.5 rounded-[12px] text-[11.5px] border ${
+                          className={`grid grid-cols-12 items-center h-[46px] px-5 rounded-[14px] text-[12px] border ${
                             idx === 0
-                              ? 'bg-white/[0.08] border-white/[0.1]'
-                              : 'bg-white/[0.02] border-white/[0.04]'
+                              ? 'bg-white/[0.09] border-white/[0.12]'
+                              : 'bg-white/[0.03] border-white/[0.04]'
                           }`}
                         >
-                          <span className="col-span-3 text-[#ababab] whitespace-nowrap">
+                          <span className="col-span-3 text-white/75 whitespace-nowrap">
                             {row.date}
                           </span>
-                          <span className="col-span-3 text-[#ababab] whitespace-nowrap">
+                          <span className="col-span-3 text-white/75 whitespace-nowrap">
                             {row.time}
                           </span>
-                          <span className="col-span-4 font-[500] text-white/90 whitespace-nowrap">
+                          <span className="col-span-4 font-[500] text-white whitespace-nowrap">
                             {row.host}
                           </span>
-                          <span className="col-span-2 inline-flex items-center gap-1.5 text-[#ababab] whitespace-nowrap">
+                          <span className="col-span-2 inline-flex items-center gap-1.5 text-white/80 whitespace-nowrap">
                             <StatusDot state={row.level} />
                             <span>{row.level}</span>
                           </span>
